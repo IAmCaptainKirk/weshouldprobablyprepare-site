@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>What we're watching</title>
+    <link>https://weshouldprobablyprepare.com/watching/</link>
+    <description>Recent notes on AI-risk and preparedness news.</description>
+    <item>
+      <title>Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack, KDOL Provides Update On AI Cyberattack Impacts</title>
+      <link>https://content.govdelivery.com/accounts/KSOG/bulletins/4373616</link>
+      <guid isPermaLink="false">https://weshouldprobablyprepare.com/watching/#kansas-labor-ai-cyberattack-2026</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://content.govdelivery.com/accounts/KSOG/bulletins/4373616">Kansas Office of the Governor</source>
+      <description>The Kansas Department of Labor confirmed that an AI agent accessed personal information from its unemployment system, which can include names, Social Security numbers, or banking details for people who filed claims between July 1, 2018 and December 9, 2026. For a household, the practical step is ordinary identity hygiene: watch bank accounts, check credit reports, and be wary of messages that ask for personal information.</description>
+    </item>
+    <item>
+      <title>Defending Against Malicious Use of Agentic Offensive Frameworks</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks</link>
+      <guid isPermaLink="false">https://weshouldprobablyprepare.com/watching/#cisa-agentic-offensive-frameworks-2026</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks">CISA</source>
+      <description>CISA reported that, as of November 2026, it had responded to incidents involving large-language-model tools that automate stages of cyber intrusions against governments and critical infrastructure. The agency says these tools do not invent new weaknesses; they let attackers try known ones faster, which is a reason for organizations to keep basic defenses current. The alert was last revised on December 15, 2026.</description>
+    </item>
+    <item>
+      <title>Defending Against an Active Threat to Siemens S7 Series PLCs</title>
+      <link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-231a</link>
+      <guid isPermaLink="false">https://weshouldprobablyprepare.com/watching/#cisa-siemens-plc-ai-scripts-2026</guid>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-231a">CISA</source>
+      <description>NSA, CISA, FBI, the Department of Energy, and EPA said threat actors are using AI assistance to generate exploitation scripts against internet-exposed Siemens S7 controllers. The advisory describes reconnaissance and capability development, and it says poorly protected controllers could be disrupted. It does not report a confirmed AI-driven outage of a U.S. power grid or water system.</description>
+    </item>
+    <item>
+      <title>CISA Urges Water and Wastewater Systems Sector to Protect OT Against Activity Targeting PLCs</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/07/30/cisa-urges-water-and-wastewater-systems-sector-protect-ot-against-activity-targeting-plcs</link>
+      <guid isPermaLink="false">https://weshouldprobablyprepare.com/watching/#cisa-water-plc-alert-2026</guid>
+      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/alerts/2026/07/30/cisa-urges-water-and-wastewater-systems-sector-protect-ot-against-activity-targeting-plcs">CISA</source>
+      <description>CISA reported a rise in attacks on programmable logic controllers at water and wastewater systems, including password changes that locked operators out. The agency said this activity has resulted in boil water notices and sustained manual operations, and it urged operators to take exposed controllers off the internet. The alert does not attribute the activity to AI.</description>
+    </item>
+    <item>
+      <title>OpenAI’s Frontier Governance Framework</title>
+      <link>https://openai.com/index/openai-frontier-governance-framework/</link>
+      <guid isPermaLink="false">https://weshouldprobablyprepare.com/watching/#openai-frontier-governance-2026</guid>
+      <pubDate>Thu, 28 May 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/index/openai-frontier-governance-framework/">OpenAI</source>
+      <description>OpenAI said the framework explains how its safety practices line up with newer legal requirements, while its Preparedness Framework remains the base for managing severe risks. The document covers cyber offense, chemical and biological risks, harmful manipulation, and loss of control. It is a company policy note, not a report of an incident.</description>
+    </item>
+    <item>
+      <title>Strengthening our Frontier Safety Framework</title>
+      <link>https://deepmind.google/blog/strengthening-our-frontier-safety-framework/</link>
+      <guid isPermaLink="false">https://weshouldprobablyprepare.com/watching/#deepmind-frontier-safety-framework-2026</guid>
+      <pubDate>Fri, 17 Apr 2026 00:00:00 GMT</pubDate>
+      <source url="https://deepmind.google/blog/strengthening-our-frontier-safety-framework/">Google DeepMind</source>
+      <description>Google DeepMind’s note, first published September 22, 2025 and updated April 17, 2026, describes how the lab tracks capability levels that could lead to severe harm. The April update adds Tracked Capability Levels so some risks can be evaluated before they reach the more serious thresholds. This is a lab safety process, not a household alert.</description>
+    </item>
+    <item>
+      <title>EPA, FBI, CISA, NSA Issue Joint Cybersecurity Advisory to Water System Regarding Iranian-Affiliated Cyber Attacks</title>
+      <link>https://www.epa.gov/newsreleases/epa-fbi-cisa-nsa-issue-joint-cybersecurity-advisory-water-system-regarding-iranian</link>
+      <guid isPermaLink="false">https://weshouldprobablyprepare.com/watching/#epa-water-iranian-advisory-2026</guid>
+      <pubDate>Mon, 06 Apr 2026 00:00:00 GMT</pubDate>
+      <source url="https://www.epa.gov/newsreleases/epa-fbi-cisa-nsa-issue-joint-cybersecurity-advisory-water-system-regarding-iranian">U.S. Environmental Protection Agency</source>
+      <description>The agencies said U.S. organizations, including drinking water and wastewater systems, were seeing exploitation and, in some cases, disruption of operational technology. EPA said reported effects included wiped configurations, tampered sensors, and disrupted operator displays, with operational disruption and financial loss. The release does not describe an AI-driven attack.</description>
+    </item>
+    <item>
+      <title>Poland Energy Sector Cyber Incident Highlights OT and ICS Security Gaps</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/02/10/poland-energy-sector-cyber-incident-highlights-ot-and-ics-security-gaps</link>
+      <guid isPermaLink="false">https://weshouldprobablyprepare.com/watching/#poland-energy-cyber-incident-2026</guid>
+      <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/alerts/2026/02/10/poland-energy-sector-cyber-incident-highlights-ot-and-ics-security-gaps">CISA</source>
+      <description>CISA said attackers compromised operational technology at Polish renewable plants and a combined heat and power plant, using vulnerable internet-facing devices and default credentials. The affected renewable systems kept producing power, but operators could not control or monitor them as designed. The alert does not describe an AI attack, and it is about Poland, not a U.S. grid outage.</description>
+    </item>
+    <item>
+      <title>International AI Safety Report 2026</title>
+      <link>https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026</link>
+      <guid isPermaLink="false">https://weshouldprobablyprepare.com/watching/#international-ai-safety-report-2026</guid>
+      <pubDate>Tue, 03 Feb 2026 00:00:00 GMT</pubDate>
+      <source url="https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026">International AI Safety Report</source>
+      <description>The February 2026 report, chaired by Yoshua Bengio, says evidence is growing for several risks, including AI-assisted cyberattacks, while noting that it is still hard to measure whether AI has increased the overall scale of attacks. It separates harms already documented from risks that remain uncertain. The report is written for policymakers, and it is useful as a plain map of what is known and what is not.</description>
+    </item>
+    <item>
+      <title>Disrupting the first reported AI-orchestrated cyber espionage campaign</title>
+      <link>https://www.anthropic.com/news/disrupting-AI-espionage</link>
+      <guid isPermaLink="false">https://weshouldprobablyprepare.com/watching/#anthropic-ai-espionage-2025</guid>
+      <pubDate>Thu, 13 Nov 2025 00:00:00 GMT</pubDate>
+      <source url="https://www.anthropic.com/news/disrupting-AI-espionage">Anthropic</source>
+      <description>Anthropic reported that a group it assessed as Chinese state-sponsored used Claude Code to attempt intrusions against about thirty targets and succeeded in a small number of cases. The company said the AI performed most of the work, with people stepping in at a few decision points, and that the model sometimes invented results. The targets named were large organizations, not household devices.</description>
+    </item>
+  </channel>
+</rss>
