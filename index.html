@@ -36,7 +36,7 @@
   
   
   <nav class="dots" aria-label="Sections">
-    <a href="#intro" data-dot="intro" aria-label="Intro"></a><a href="#calculator" data-dot="calculator" aria-label="Calculator"></a><a href="#supplies" data-dot="supplies" aria-label="Supplies"></a><a href="#map" data-dot="map" aria-label="Map"></a><a href="#library" data-dot="library" aria-label="Library"></a><a href="#family" data-dot="family" aria-label="Family"></a><a href="#vault" data-dot="vault" aria-label="Vault"></a><a href="#power" data-dot="power" aria-label="Power"></a><a href="#radio" data-dot="radio" aria-label="Radio"></a><a href="#shop" data-dot="shop" aria-label="Shop"></a><a href="#watching" data-dot="watching" aria-label="What we're watching"></a><a href="#pricing" data-dot="pricing" aria-label="Pricing"></a><a href="#close" data-dot="close" aria-label="Close"></a>
+    <a href="#intro" data-dot="intro" aria-label="Intro"></a><a href="#map" data-dot="map" aria-label="Offline map"></a><a href="#library" data-dot="library" aria-label="Offline Wiki"></a><a href="#calculator" data-dot="calculator" aria-label="Calculator"></a><a href="#supplies" data-dot="supplies" aria-label="Supplies"></a><a href="#family" data-dot="family" aria-label="Family"></a><a href="#vault" data-dot="vault" aria-label="Vault"></a><a href="#power" data-dot="power" aria-label="Power"></a><a href="#radio" data-dot="radio" aria-label="Radio"></a><a href="#consulting" data-dot="consulting" aria-label="Prepper Consulting"></a><a href="#wiki" data-dot="wiki" aria-label="Offline Wiki"></a><a href="#kit" data-dot="kit" aria-label="The Kit"></a><a href="#premium" data-dot="premium" aria-label="Premium"></a><a href="#backup" data-dot="backup" aria-label="Backup power"></a><a href="#watching" data-dot="watching" aria-label="What we're watching"></a><a href="#pricing" data-dot="pricing" aria-label="Pricing"></a><a href="#shop" data-dot="shop" aria-label="Shop"></a><a href="#close" data-dot="close" aria-label="Close"></a>
   </nav>
   <main id="content" class="snap">
     <section class="panel tone-ink" id="intro" aria-labelledby="intro-heading">
@@ -58,9 +58,43 @@
     </figure>
     </section>
     
-    <section class="panel tone-cream" id="calculator" aria-labelledby="calculator-heading">
+    <section class="panel tone-cream" id="map" aria-labelledby="map-heading">
       <div class="panel-copy">
-        <p class="kicker">02 · Calculator</p>
+        <p class="kicker">02 · Offline map</p>
+        <h2 id="map-heading">Your ZIP, saved.</h2>
+        <p class="panel-line">Cache local emergency contacts and places for your ZIP code on the phone, for when cell towers or power go out.</p>
+      </div>
+      <figure class="device-figure">
+      <div class="device">
+        <picture>
+          <source type="image/avif" srcset="/screens/04-map-directory.avif">
+          <source type="image/webp" srcset="/screens/04-map-directory.webp">
+          <img src="/screens/04-map-directory.webp" width="780" height="1688" alt="Offline Bend map with a pin for the Bi-Mart directory listing." loading="lazy">
+        </picture>
+      </div>
+      <figcaption class="map-credit">Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>; map tiles <a href="https://openfreemap.org/">OpenFreeMap</a>, rendered with MapLibre. Listings do not imply that a business or emergency service is open.</figcaption>
+    </figure>
+    </section>
+    <section class="panel tone-green" id="library" aria-labelledby="library-heading">
+      <div class="panel-copy">
+        <p class="kicker">03 · Offline Wiki</p>
+        <h2 id="library-heading">Guides that stay readable.</h2>
+        <p class="panel-line">Plain-English notes on water, first aid, outages, and cash when cards stop.</p>
+      </div>
+      <figure class="device-figure">
+      <div class="device">
+        <picture>
+          <source type="image/avif" srcset="/screens/05-library.avif">
+          <source type="image/webp" srcset="/screens/05-library.webp">
+          <img src="/screens/05-library.webp" width="780" height="1688" alt="Library screen listing saved guides for stored water, first aid, food storage, and sanitation." loading="lazy">
+        </picture>
+      </div>
+      
+    </figure>
+    </section>
+    <section class="panel tone-ink" id="calculator" aria-labelledby="calculator-heading">
+      <div class="panel-copy">
+        <p class="kicker">04 · Calculator</p>
         <h2 id="calculator-heading">How long it lasts.</h2>
         <p class="panel-line">See how many days of food and water the household has.</p>
       </div>
@@ -75,9 +109,9 @@
       
     </figure>
     </section>
-    <section class="panel tone-green" id="supplies" aria-labelledby="supplies-heading">
+    <section class="panel tone-cream" id="supplies" aria-labelledby="supplies-heading">
       <div class="panel-copy">
-        <p class="kicker">03 · Supplies</p>
+        <p class="kicker">05 · Supplies</p>
         <h2 id="supplies-heading">What you already have.</h2>
         <p class="panel-line">Dates and reminders, before food, water, or batteries expire.</p>
       </div>
@@ -87,40 +121,6 @@
           <source type="image/avif" srcset="/screens/03-supplies-expiration.avif">
           <source type="image/webp" srcset="/screens/03-supplies-expiration.webp">
           <img src="/screens/03-supplies-expiration.webp" width="780" height="1688" alt="Expiration tracker listing canned soup and beans, allergy medicine, and AA batteries due within 30 days." loading="lazy">
-        </picture>
-      </div>
-      
-    </figure>
-    </section>
-    <section class="panel tone-ink" id="map" aria-labelledby="map-heading">
-      <div class="panel-copy">
-        <p class="kicker">04 · Map</p>
-        <h2 id="map-heading">The area, saved.</h2>
-        <p class="panel-line">Places and phone numbers, when there is no signal.</p>
-      </div>
-      <figure class="device-figure">
-      <div class="device">
-        <picture>
-          <source type="image/avif" srcset="/screens/04-map-directory.avif">
-          <source type="image/webp" srcset="/screens/04-map-directory.webp">
-          <img src="/screens/04-map-directory.webp" width="780" height="1688" alt="Offline Bend map with a pin for the Bi-Mart directory listing." loading="lazy">
-        </picture>
-      </div>
-      <figcaption class="map-credit">Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>; map tiles <a href="https://openfreemap.org/">OpenFreeMap</a>, rendered with MapLibre. Listings do not imply that a business or emergency service is open.</figcaption>
-    </figure>
-    </section>
-    <section class="panel tone-cream" id="library" aria-labelledby="library-heading">
-      <div class="panel-copy">
-        <p class="kicker">05 · Library</p>
-        <h2 id="library-heading">Guides, offline.</h2>
-        <p class="panel-line">Water, first aid, and outages, readable with no internet.</p>
-      </div>
-      <figure class="device-figure">
-      <div class="device">
-        <picture>
-          <source type="image/avif" srcset="/screens/05-library.avif">
-          <source type="image/webp" srcset="/screens/05-library.webp">
-          <img src="/screens/05-library.webp" width="780" height="1688" alt="Library screen listing saved guides for stored water, first aid, food storage, and sanitation." loading="lazy">
         </picture>
       </div>
       
@@ -194,24 +194,68 @@
       
     </figure>
     </section>
-    <section class="panel tone-ink" id="shop" aria-labelledby="shop-heading">
-      <div class="panel-copy">
-        <p class="kicker">10 · Shop</p>
-        <h2 id="shop-heading">What to buy next.</h2>
-        <p class="panel-line">A gear guide for the gaps the plan still shows.</p>
+    <section class="panel tone-ink" id="consulting" aria-labelledby="consulting-heading">
+      <div class="panel-copy panel-wide">
+        <p class="kicker">Prepper Consulting</p>
+        <h2 id="consulting-heading">A plan, without the overwhelm.</h2>
+        <p class="panel-line">One-on-one guidance or a plain Q&amp;A, for a household that wants a practical preparedness plan.</p>
+        <p class="consult-action"><a class="contact-button" href="mailto:kirk@propagateworks.com?subject=Preparedness%20Consulting%20Inquiry">Contact</a></p>
       </div>
-      <figure class="device-figure">
-      <div class="device">
-        <picture>
-          <source type="image/avif" srcset="/screens/10-shop.avif">
-          <source type="image/webp" srcset="/screens/10-shop.webp">
-          <img src="/screens/10-shop.webp" width="780" height="1688" alt="Gear guide showing a lantern at $9.99 and a weather radio at $19.99 as retail references." loading="lazy">
-        </picture>
-      </div>
-      
-    </figure>
     </section>
-    <section class="panel tone-cream" id="watching" aria-labelledby="watching-heading">
+    <section class="panel tone-cream" id="wiki" aria-labelledby="wiki-heading">
+      <div class="panel-copy panel-wide">
+        <p class="kicker">Offline Wiki</p>
+        <h2 id="wiki-heading">Plain-English guides.</h2>
+        <p class="panel-line">Offline-ready reference notes for ordinary households, readable with no internet.</p>
+        <ul class="service-list">
+          <li>Why keep emergency cash, and a modest reserve in small bills you can actually spend.</li>
+          <li>What we're watching: plain-language notes on cybersecurity stories, written for regular people.</li>
+          <li>Water, first aid, food storage, sanitation, and what to do when phones or power fail.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="panel tone-ink" id="kit" aria-labelledby="kit-heading">
+      <div class="panel-copy panel-wide">
+        <p class="kicker">Printed plan</p>
+        <h2 id="kit-heading">Still works with no battery.</h2>
+        <div class="kit-pair">
+          <article>
+            <h3>The Kit</h3>
+            <p>$99 one time</p>
+            <p>A printed preparedness binder and guidebook, so the household plan is still there when the phone is dead.</p>
+          </article>
+          <article>
+            <h3>Premium Plus</h3>
+            <p>$149 one time</p>
+            <p>The printed plan, plus a 128 GB offline USB with the same household copy.</p>
+          </article>
+        </div>
+        <p class="panel-line">Paper and drive ship within the US, through our store.</p>
+      </div>
+    </section>
+    <section class="panel tone-green" id="premium" aria-labelledby="premium-heading">
+      <div class="panel-copy panel-wide">
+        <p class="kicker">Premium</p>
+        <h2 id="premium-heading">The fuller household plan.</h2>
+        <p class="panel-line">$4.99/month. The Free app and the free email newsletter stay free.</p>
+        <ul class="service-list">
+          <li>Encrypted Digital Vault for passports, insurance, prescriptions, and emergency contacts, under Face ID.</li>
+          <li>The full Offline Wiki.</li>
+          <li>Expiration and rotation reminders.</li>
+          <li>Home Shutoff Photo Guide for water, gas, and the breaker.</li>
+          <li>Outage Mode.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="panel tone-cream" id="backup" aria-labelledby="backup-heading">
+      <div class="panel-copy panel-wide">
+        <p class="kicker">Coming soon</p>
+        <h2 id="backup-heading">Backup power.</h2>
+        <p class="panel-line">Notes on batteries and home solar, for a household that wants the fridge and the phones to last longer.</p>
+        <p class="panel-line">This section will grow as that guidance is ready. Nothing to buy here yet.</p>
+      </div>
+    </section>
+    <section class="panel tone-ink" id="watching" aria-labelledby="watching-heading">
       <div class="panel-copy panel-wide">
         <p class="kicker">Notes</p>
         <h2 id="watching-heading">What we're watching.</h2>
@@ -245,6 +289,112 @@
         </form>
       </div>
     </section>
+    
+    <section class="panel tone-cream" id="shop" aria-labelledby="shop-heading">
+      <div class="panel-copy">
+        <p class="kicker">Shop</p>
+        <h2 id="shop-heading">Good things to have.</h2>
+        <p class="panel-line">A curated gear guide for the gaps the plan still shows.</p>
+      </div>
+      <div class="shop-board">
+        <ul class="shop-kits">
+          <li class="shop-kit">
+            <picture>
+            <source type="image/avif" srcset="/shop/package-ready-kit.avif">
+            <source type="image/webp" srcset="/shop/package-ready-kit.webp">
+            <img src="/shop/package-ready-kit.webp" width="720" height="540" alt="Illustration of a ready kit with water, food pouches, a radio, a lantern, and a bag. Not a photo of a specific kit." loading="lazy">
+          </picture>
+            <p class="shop-note">Curated kit</p>
+            <p class="shop-name">Ready Kit</p>
+          </li>
+          <li class="shop-kit">
+            <picture>
+            <source type="image/avif" srcset="/shop/package-built-to-last.avif">
+            <source type="image/webp" srcset="/shop/package-built-to-last.webp">
+            <img src="/shop/package-built-to-last.webp" width="720" height="540" alt="Illustration of stored food, water gear, radios, and a power station. Not a photo of a specific kit." loading="lazy">
+          </picture>
+            <p class="shop-note">Long-term food</p>
+            <p class="shop-name">Built to Last</p>
+          </li>
+          <li class="shop-kit">
+            <picture>
+            <source type="image/avif" srcset="/shop/package-essentials.avif">
+            <source type="image/webp" srcset="/shop/package-essentials.webp">
+            <img src="/shop/package-essentials.webp" width="720" height="540" alt="Illustration of pantry jars, water jugs, a flashlight, and a small bag. Not a photo of a specific kit." loading="lazy">
+          </picture>
+            <p class="shop-note">Pantry essentials</p>
+            <p class="shop-name">Essentials</p>
+          </li>
+        </ul>
+        <ul class="shop-gear">
+          <li>
+            <picture>
+            <source type="image/avif" srcset="/shop/shop-water-jugs.avif">
+            <source type="image/webp" srcset="/shop/shop-water-jugs.webp">
+            <img src="/shop/shop-water-jugs.webp" width="480" height="480" alt="Illustration of stacked water containers. Not a photo of a specific model." loading="lazy">
+          </picture>
+            <p class="shop-name">Water storage</p>
+          </li>
+          <li>
+            <picture>
+            <source type="image/avif" srcset="/shop/shop-meals.avif">
+            <source type="image/webp" srcset="/shop/shop-meals.webp">
+            <img src="/shop/shop-meals.webp" width="480" height="480" alt="Illustration of three food pouches. Not a photo of a specific product." loading="lazy">
+          </picture>
+            <p class="shop-name">Emergency food</p>
+          </li>
+          <li>
+            <picture>
+            <source type="image/avif" srcset="/shop/shop-radio.avif">
+            <source type="image/webp" srcset="/shop/shop-radio.webp">
+            <img src="/shop/shop-radio.webp" width="480" height="480" alt="Illustration of a weather radio. Not a photo of a specific model." loading="lazy">
+          </picture>
+            <p class="shop-name">Weather radio</p>
+          </li>
+          <li>
+            <picture>
+            <source type="image/avif" srcset="/shop/shop-lantern.avif">
+            <source type="image/webp" srcset="/shop/shop-lantern.webp">
+            <img src="/shop/shop-lantern.webp" width="480" height="480" alt="Illustration of a lantern. Not a photo of a specific model." loading="lazy">
+          </picture>
+            <p class="shop-name">Lantern</p>
+          </li>
+          <li>
+            <picture>
+            <source type="image/avif" srcset="/shop/shop-water-filter.avif">
+            <source type="image/webp" srcset="/shop/shop-water-filter.webp">
+            <img src="/shop/shop-water-filter.webp" width="480" height="480" alt="Illustration of a water filter and bottles. Not a photo of a specific model." loading="lazy">
+          </picture>
+            <p class="shop-name">Water filter</p>
+          </li>
+          <li>
+            <picture>
+            <source type="image/avif" srcset="/shop/shop-first-aid.avif">
+            <source type="image/webp" srcset="/shop/shop-first-aid.webp">
+            <img src="/shop/shop-first-aid.webp" width="480" height="480" alt="Illustration of a first-aid pouch. Not a photo of a specific kit." loading="lazy">
+          </picture>
+            <p class="shop-name">First-aid kit</p>
+          </li>
+          <li>
+            <picture>
+            <source type="image/avif" srcset="/shop/shop-two-way-radios.avif">
+            <source type="image/webp" srcset="/shop/shop-two-way-radios.webp">
+            <img src="/shop/shop-two-way-radios.webp" width="480" height="480" alt="Illustration of a two-way radio pair. Not a photo of a specific model." loading="lazy">
+          </picture>
+            <p class="shop-name">Two-way radios</p>
+          </li>
+          <li>
+            <picture>
+            <source type="image/avif" srcset="/shop/shop-power-station.avif">
+            <source type="image/webp" srcset="/shop/shop-power-station.webp">
+            <img src="/shop/shop-power-station.webp" width="480" height="480" alt="Illustration of a portable power station. Not a photo of a specific model." loading="lazy">
+          </picture>
+            <p class="shop-name">Power station</p>
+          </li>
+        </ul>
+        <p class="shop-disclosure">Illustrations, not photos of a specific model or kit. Nothing is sold on this page.</p>
+      </div>
+    </section>
     <section class="panel tone-ink" id="close" aria-labelledby="close-heading">
       <div class="panel-copy">
         <p class="kicker">A note from Kirk</p>
@@ -252,7 +402,7 @@
         <p class="panel-line">I'm not an expert. I'm a dad with a lot of questions.</p>
         <p class="panel-line">We're figuring this out too.</p>
         
-        <p class="close-links"><a href="/privacy/">Privacy</a> · <a href="/credits/">Credits</a> · A <a href="https://propagateworks.com">Propagate Works</a> product.</p>
+        <p class="close-links"><a href="/support/">Support</a> · <a href="/privacy/">Privacy</a> · <a href="/credits/">Credits</a> · A <a href="https://propagateworks.com">Propagate Works</a> product.</p>
       </div>
     </section>
   </main>
