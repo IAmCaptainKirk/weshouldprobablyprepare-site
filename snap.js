@@ -51,14 +51,6 @@ if (page) {
   window.addEventListener("scroll", syncActive, { passive: true });
   syncActive();
 
-  document.querySelectorAll(".signup").forEach((form) => {
-    form.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const note = form.querySelector(".signup-note");
-      if (note) note.textContent = "Newsletter launching soon. Nothing is stored yet.";
-    });
-  });
-
   window.addEventListener("keydown", (event) => {
     if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey) return;
     const tag = event.target && event.target.tagName;
