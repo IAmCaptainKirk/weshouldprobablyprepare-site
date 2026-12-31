@@ -40,13 +40,31 @@
   </nav>
   <main id="content" class="snap">
     <section class="panel tone-ink intro-overview" id="intro" aria-labelledby="intro-heading">
-      <div class="panel-copy intro-copy">
+      <div class="intro-main">
         <p class="brand-lockup"><img src="/brand/symbol.svg" width="36" height="36" alt=""> <span class="wordmark">we should probably prepare</span></p>
-        <h1 id="intro-heading">we should probably prepare</h1>
-        <p class="panel-line">We're figuring this out too. Pull up a chair.</p>
-        
+        <div class="panel-copy intro-copy">
+          <h1 id="intro-heading">How long would<br> your supplies <em>last?</em></h1>
+          <p class="panel-line">We're figuring this out too. Pull up a chair.</p>
+          <div class="intro-actions">
+            <a class="intro-action" href="#calculator">View calculator <span aria-hidden="true">→</span></a>
+            <a class="scroll-cue" href="#map" aria-label="See how it works">
+              <span>See how it works</span>
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 9.5 12 15.5 18 9.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
       </div>
-      <ul class="feature-grid">
+      <figure class="device-figure">
+      <div class="device">
+        <picture>
+          <source type="image/avif" srcset="/screens/01-home.avif">
+          <source type="image/webp" srcset="/screens/01-home.webp">
+          <img src="/screens/01-home.webp" width="780" height="1688" alt="Dark Home dashboard showing 24 percent planning coverage, 2 days covered, and the Continue Day 1 water basics action." fetchpriority="high">
+        </picture>
+      </div>
+
+    </figure>
+      <ul class="feature-grid" aria-label="Explore features">
         <li>
           <a class="feature-card" href="#map">
             <svg class="feature-card-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z"/><circle cx="12" cy="11" r="2.1"/></svg>
@@ -160,20 +178,6 @@
           </a>
         </li>
       </ul>
-      <figure class="device-figure">
-      <div class="device">
-        <picture>
-          <source type="image/avif" srcset="/screens/01-home.avif">
-          <source type="image/webp" srcset="/screens/01-home.webp">
-          <img src="/screens/01-home.webp" width="780" height="1688" alt="Dark Home dashboard showing 24 percent planning coverage, 2 days covered, and the Continue Day 1 water basics action." fetchpriority="high">
-        </picture>
-      </div>
-      
-    </figure>
-      <a class="scroll-cue" href="#map" aria-label="See how it works">
-        <span>See how it works</span>
-        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 9.5 12 15.5 18 9.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
     </section>
     
     <section class="panel tone-cream" id="map" aria-labelledby="map-heading">
