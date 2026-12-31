@@ -49,7 +49,7 @@
     <h2>Device storage and copies</h2>
     <p>App files use iOS file protection. Your plan is included in device backups. Enable encrypted backups when backing up to a computer; the app cannot enforce that setting. You control JSON and PDF exports. Keep exported files and printed copies somewhere safe.</p>
     <h2>Optional maps and camera</h2>
-    <p>Opening a map sends requested map areas and your IP address to OpenFreeMap. ZIP lookup sends your query to Apple. We do not send household notes or names to these services. <a href="https://openfreemap.org/privacy/">OpenFreeMap explains its handling and retention</a>. The app does not request GPS access. The optional barcode scanner processes camera input on the device.</p>
+    <p>Opening a map sends requested map areas and your IP address to OpenFreeMap. ZIP search uses the local index first. When online, unmatched ZIPs go to Apple. We do not send household notes or names to these services. <a href="https://openfreemap.org/privacy/">OpenFreeMap explains its handling and retention</a>. The app does not request GPS access. The optional barcode scanner processes camera input on the device.</p>
     <h2>Reminders and tracking</h2>
     <p>Supply reminders are local notifications with generic wording. The app has no advertising, tracking or analytics SDK. Household details are not included in app logs.</p>
     <h2>Deleting and exporting</h2>
@@ -60,7 +60,7 @@
     <p>Support emails are kept for 12 months after the conversation ends, then deleted. Anyone can request deletion of their support emails by emailing <a href="mailto:kirk@propagateworks.com">kirk@propagateworks.com</a>, and we complete deletion within 30 days.</p>
     <p>Contact: <a href="mailto:kirk@propagateworks.com">kirk@propagateworks.com</a>.</p>
     <h2>Offline local directory</h2>
-    <p>Directory downloads never start automatically. Only tapping Download area directory or Update area directory requests OpenStreetMap listings from overpass-api.de. The disclosure appears before that button. The service receives the selected area bounds and your IP address, but no household notes, contacts, or medical data. Saved extracts remain on your device and in backups. Public service operators may retain request logs under their policies. Requests are serialized and rate limited; failed requests are not retried automatically.</p>
+    <p>Tiles alone do not request listings. Choosing Download map and places, Download area directory or Update area directory requests OpenStreetMap listings from overpass-api.de. The disclosure appears before that button. The service receives the selected area bounds and your IP address, but no household notes, contacts, or medical data. Saved extracts remain on your device and in backups. Public service operators may retain request logs under their policies. Requests are serialized and rate limited; failed requests are not retried automatically.</p>
     <h2>Private document vault</h2>
     <p>Imported PDFs and images are encrypted locally, including their names. Face ID or device passcode protects access. The app does not upload vault files. They remain eligible for device backups; encrypted computer backups are needed to migrate the Keychain key. Your backup settings are controlled by iOS, not this app. Authenticated household JSON exports include decrypted vault files. Deleting app data removes vault copies and their key but not original imports or older backups.</p>
     <h2>Premium subscriptions</h2>

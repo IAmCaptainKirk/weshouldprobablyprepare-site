@@ -2214,3 +2214,48 @@ body.snap-page {
 
   .shop-note { font-size: 0.55rem; padding: 0.28rem 0.28rem 0; }
 }
+
+.film-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 2.85rem;
+  color: #fbf6ee;
+  font-weight: 700;
+  text-decoration: none;
+}
+.film-link svg, .film-link:hover { color: #ff7848; }
+.film-link span { font-size: .85em; color: #c9d2cc; }
+.film {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  width: min(92vw, 28rem, calc((100dvh - 5rem) * .5625));
+  max-height: 100dvh;
+}
+.film::backdrop { background: rgba(6, 14, 11, .94); }
+.film form { text-align: right; }
+.film button {
+  font: inherit;
+  font-weight: 700;
+  color: #fbf6ee;
+  background: none;
+  cursor: pointer;
+  padding: .8rem .5rem;
+  border: none;
+  outline-offset: -3px;
+}
+.film video { display: block; width: 100%; aspect-ratio: 9 / 16; background: black; border-radius: .9rem; }
+html:has(.film[open]) { overflow: hidden; }
+@media (max-width: 859px) {
+  .film-link { font-size: .91rem; }
+  .intro-actions .scroll-cue { flex-basis: 100%; justify-content: center; }
+}
+@media (max-width: 359px) {
+  .intro-action, .film-link { font-size: .82rem; gap: .3rem; }
+  .intro-action { padding-inline: .65rem; }
+  .film-link svg { width: 1.4rem; }
+}

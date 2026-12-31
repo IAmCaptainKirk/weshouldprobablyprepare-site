@@ -52,6 +52,7 @@ if (page) {
   syncActive();
 
   window.addEventListener("keydown", (event) => {
+    if (document.querySelector(".film[open]")) return;
     if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey) return;
     const tag = event.target && event.target.tagName;
     if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
@@ -70,5 +71,33 @@ if (page) {
     else return;
     event.preventDefault();
     panels[next].scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+  });
+}
+
+const film = document.querySelector(".film");
+const watch = document.querySelector(".film-link");
+if (watch && film?.showModal) {
+  const player = film.querySelector("video");
+  watch.setAttribute("aria-haspopup", "dialog");
+  watch.addEventListener("click", (event) => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    film.showModal();
+    player.src = watch.href;
+    player.play().catch(() => { /* Native controls remain available. */ });
+  });
+  film.addEventListener("click", (event) => {
+    if (event.target === film) film.close();
+  });
+  film.addEventListener("close", () => {
+    player.pause();
+    player.removeAttribute("src");
+    player.load();
+  });
+  player.addEventListener("error", () => {
+    if (film.open && player.hasAttribute("src")) {
+      film.close();
+      window.location.assign(watch.href);
+    }
   });
 }
