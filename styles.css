@@ -2265,3 +2265,19 @@ html:has(.film[open]) { overflow: hidden; }
   .intro-action { padding-inline: .65rem; }
   .film-link svg { width: 1.4rem; }
 }
+
+.intro-overview .briefing-link {
+  margin-left: auto;
+  padding: .65rem 0 .65rem .4rem;
+  font-weight: 700;
+  font-size: .92rem;
+  color: #ff9c65;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.briefing-link:hover { text-decoration: underline; }
+@media (max-width: 520px) {
+  .intro-overview .brand-lockup { gap: .35rem; }
+  .intro-overview .wordmark { font-size: clamp(.78rem, 3.55vw, 1.1rem); }
+  .intro-overview .briefing-link { font-size: clamp(.7rem, 3.1vw, .9rem); }
+}
